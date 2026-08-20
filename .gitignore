@@ -38,3 +38,4 @@ bus.jpg
 
 # All generated dataset artifacts
 datasets/
+*.part
