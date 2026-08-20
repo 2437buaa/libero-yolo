@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environments
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Model weights
+*.pt
+*.onnx
+*.engine
+
+# Training and inference outputs
+runs/
+outputs/
+
+# Generated datasets: retain YAML/JSON configs, ignore bulk data
+datasets/**/images/
+datasets/**/labels/
+datasets/**/masks/
+datasets/**/previews/
+datasets/**/*.cache
+*.npy
+
+# Downloaded demo assets
+bus.jpg
+
+# Logs
+*.log
+
+# All generated dataset artifacts
+datasets/
